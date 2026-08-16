@@ -89,13 +89,6 @@ A database-driven banking application designed to understand **DBMS, SQL, PL/SQL
 **Technologies:** Java • SQL • Oracle • JDBC
 
 ---
-
-### 📄 AI Resume Maker
-
-A web-based resume builder designed to help users create professional resumes.
-
-**Technologies:** Python • Django • HTML • CSS • PDF Generation
-
 ---
 
 ### 🖨️ Online Printing System
@@ -105,11 +98,6 @@ A web application concept for managing printing services with user registration 
 **Technologies:** Java • JDBC • MySQL • HTML • CSS • JavaScript
 
 ---
-
-### 🌱 StrawNova
-
-A startup-oriented project focused on converting **agricultural crop residue into useful products such as mushrooms and organic compost**, helping reduce crop-residue burning and create additional value for farmers.
-
 ---
 
 ## 📈 My Current Learning Journey
@@ -204,11 +192,11 @@ Cloud & DevOps
 
 I'm always interested in **learning, building projects, solving problems, and connecting with other developers**.
 
-📧 Email: **[your-email@example.com](mailto:your-email@example.com)**
+📧 Email: **[srinivasulu3621@gmail.com](mailto:your-email@example.com)**
 
-💼 LinkedIn: **Add your LinkedIn profile**
+💼 LinkedIn: **https://www.linkedin.com/in/srinivasulu-koduru-2699aa425/**
 
-🐙 GitHub: **YOUR_USERNAME**
+🐙 GitHub: **srinivasulu-koduru**
 
 ---
 
