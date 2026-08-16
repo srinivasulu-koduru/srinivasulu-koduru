@@ -68,13 +68,6 @@ I regularly practice **Data Structures & Algorithms** to improve my problem-solv
 * Hashing
 * Two Pointers
 * Sliding Window
-* Stack & Queue
-* Linked List
-* Trees
-* Graphs
-* Recursion & Backtracking
-* Greedy Algorithms
-* Dynamic Programming — currently learning
 
 ### Coding Platforms
 
