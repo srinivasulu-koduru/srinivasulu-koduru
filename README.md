@@ -156,23 +156,27 @@ Cloud & DevOps
 * [ ] Prepare for software development placements
 
 ---
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=srinivasulu-koduru&show_icons=true&hide_border=true&rank_icon=github" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinivasulu-koduru&layout=compact&hide_border=true" height="170" />
 </p>
-
----
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=srinivasulu-koduru&hide_border=true" />
 </p>
 
----
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/srinivasulu-koduru">
+    <img src="https://img.shields.io/badge/GitHub-srinivasulu--koduru-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 
 ## 📚 Currently Working On
 
